@@ -1,0 +1,4 @@
+allprojects {
+    group = 'com.northwind.fleet'
+    version = '1.14.0'
+}

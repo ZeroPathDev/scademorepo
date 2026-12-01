@@ -1,0 +1,11 @@
+{
+  "name": "@web-platform/ui-kit",
+  "version": "1.2.0",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo ui-kit"
+  },
+  "dependencies": {
+    "clsx": "^2.0.0"
+  }
+}

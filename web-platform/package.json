@@ -1,0 +1,11 @@
+{
+  "name": "web-platform",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces run build"
+  }
+}
